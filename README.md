@@ -3,7 +3,7 @@
 ### IT Support Specialist | Helpdesk & Desktop Support | L1 Technical Support
 
 📍 Mysuru, Karnataka, India · Open to relocation to Bengaluru and remote roles  
-🔗 LinkedIn: https://www.linkedin.com/in/muzammilshariff
+🔗 LinkedIn: https://www.linkedin.com/in/muzammil-shariff-0b463a26a/
 
 I am an IT Support Specialist at **KUN Innovations, Mysuru (since April 2023)**, providing first-line technical support to end users by phone, email, and in person. My day-to-day work covers Windows desktop/laptop troubleshooting, hardware and peripherals, Active Directory and Microsoft 365 user administration, network connectivity (TCP/IP, DNS, DHCP, LAN/WAN), POS and inventory systems, and vendor coordination — logged and tracked following ITIL-aligned incident practices.
 
