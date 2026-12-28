@@ -18,7 +18,8 @@ Before IT support, I spent several years in retail operations and business devel
 | Networking | TCP/IP, DNS, DHCP, LAN/WAN connectivity troubleshooting |
 | Hardware | Desktops, laptops, printers, peripherals, POS terminals |
 | Service desk | Incident logging, triage, escalation, resolution tracking (ITIL-aligned), remote support |
-| Scripting | PowerShell basics — safe, read-only information-gathering scripts |
+| Scripting & automation | PowerShell and Python — safe, read-only information-gathering scripts, reporting and triage automation |
+| AI for service desk | Building agentic-AI copilots for L1 triage: classification, KB retrieval, checklists, escalation and draft replies with human-in-the-loop |
 | Business systems | POS and inventory systems, vendor coordination and procurement support |
 
 ## Currently learning
@@ -26,6 +27,7 @@ Before IT support, I spent several years in retail operations and business devel
 - Microsoft Azure fundamentals (AZ-900 coursework)
 - PowerShell for IT support automation
 - Deeper Microsoft 365 / Entra ID administration
+- Agentic AI for IT service desk — LLM-assisted triage with guardrails, audit logs and offline fallbacks
 
 > Honest note: I am building hands-on lab experience in areas such as Intune and advanced Azure administration. I document only what I have actually done in my support role, plus clearly-labelled learning projects.
 
@@ -43,6 +45,10 @@ Before IT support, I spent several years in retail operations and business devel
 | [IT Helpdesk Playbook](https://github.com/muzzu06/it-helpdesk-playbook) | Ticket triage framework, onboarding/offboarding SOP, Windows & Microsoft 365 troubleshooting guides, anonymized sample tickets |
 | [Network Troubleshooting Guide](https://github.com/muzzu06/network-troubleshooting-guide) | Layer-by-layer method for diagnosing connectivity issues with TCP/IP, DNS, and DHCP |
 | [PowerShell IT Automation](https://github.com/muzzu06/powershell-it-automation) | Safe, read-only PowerShell scripts for gathering system, disk, and service information during support calls |
+| [AI Service Desk Agent](https://github.com/muzzu06/ai-service-desk-agent) | Python L1 copilot: ticket classification, TF-IDF KB retrieval, diagnostic checklists, escalation decisions, SLA risk, draft replies, audit log; optional LLM, works offline; 33 unit tests |
+| [Microsoft 365 Admin Automation](https://github.com/muzzu06/microsoft-365-admin-automation) | PowerShell Graph-style onboarding/offboarding, licence, inactive-account and MFA reports with -WhatIf and demo/mock mode (learning project, no production tenant) |
+| [Endpoint Health Monitoring](https://github.com/muzzu06/endpoint-health-monitoring) | Python/PowerShell endpoint collector with explained 0–100 health score and HTML/JSON reports; 36 unit tests |
+| [ITSM SLA Analytics](https://github.com/muzzu06/itsm-sla-analytics) | Python ticket analytics: SLA breaches, MTTR, first response, category trends and SVG/HTML reporting on a labelled synthetic dataset; 18 unit tests |
 
 ## Languages
 
